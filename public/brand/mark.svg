@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <defs>
+    <clipPath id="sc"><circle cx="30" cy="34" r="24"/></clipPath>
+    <mask id="sm" maskUnits="userSpaceOnUse" x="0" y="0" width="64" height="64">
+      <rect width="64" height="64" fill="#fff"/><path d="M18.6 34.6 L28 44.6 L54 11.6" fill="none" stroke="#000" stroke-width="14.6" stroke-linecap="round" stroke-linejoin="round"/>
+    </mask>
+  </defs>
+  <g mask="url(#sm)"><g clip-path="url(#sc)">
+    <rect x="4" y="10" width="54" height="7.6" fill="#C6613F" opacity="0.34"/><rect x="4" y="20.1" width="54" height="7.6" fill="#C6613F" opacity="0.5"/><rect x="4" y="30.2" width="54" height="7.6" fill="#C6613F" opacity="0.68"/><rect x="4" y="40.3" width="54" height="7.6" fill="#C6613F" opacity="0.85"/><rect x="4" y="50.4" width="54" height="7.6" fill="#C6613F" opacity="1"/>
+  </g></g><path d="M18.6 34.6 L28 44.6 L54 11.6" fill="none" stroke="#C6613F" stroke-width="7.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
